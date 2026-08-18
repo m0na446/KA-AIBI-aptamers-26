@@ -1,0 +1,25 @@
+{
+  "args": {
+    "data": "data/dataset_split.pickle",
+    "save_name": "released_eval",
+    "epochs": 200,
+    "batch_size": 16,
+    "lr": 1e-05,
+    "seed": 1004,
+    "patience": null,
+    "max_hours": null,
+    "eval_only": true,
+    "results": "results_released_full.json"
+  },
+  "results": {
+    "test_loss": 1.8793086120630809,
+    "test_roc_auc": 0.5718914175112106,
+    "test_pr_auc": 0.2966789815316916,
+    "test_acc": 0.24604012671594508,
+    "test_f1": 0.3949152542372881,
+    "test_mcc": 0.0,
+    "best_val_auc": 0.0,
+    "best_epoch": 0
+  },
+  "history": []
+}
